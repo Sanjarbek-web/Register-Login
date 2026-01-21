@@ -1,0 +1,10 @@
+[
+    {
+        "id": 1,
+        "post_title": "hello",
+        "post_description": "hello",
+        "authorId": 1,
+        "createdAt": "21.01.2026, 12:15:30",
+        "updatedAt": null
+    }
+]

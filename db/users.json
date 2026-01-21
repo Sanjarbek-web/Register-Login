@@ -1,0 +1,11 @@
+[
+    {
+        "id": 1,
+        "firstname": "sanjar",
+        "lastname": "turdiyev",
+        "email": "sanjarbek@gmail.com",
+        "password": "$2b$10$MWtLhkrYNDTVyoyyTr0XeeZKSzFSAQEhrEN5cUeHNh3yIWt0QR5/a",
+        "createdAt": "21.01.2026, 12:14:01",
+        "updatedAt": null
+    }
+]
